@@ -1,0 +1,108 @@
+/* ==== PDAM Air Theme =======================================
+   Palet:
+   --pdam-800: #005E91;  (biru gelap)
+   --pdam-600: #007BB8;
+   --pdam-500: #009FE3;  (biru utama)
+   --pdam-300: #00C6FF;  (biru muda / aksen)
+   --pdam-100: #E6F7FF;  (latang lembut)
+   --ink-900 : #0F172A;  (teks gelap)
+   --ink-600 : #475569;  (teks sekunder)
+   ========================================================== */
+
+:root{
+  --pdam-900:#00476D;
+  --pdam-800:#005E91;
+  --pdam-700:#006EA8;
+  --pdam-600:#007BB8;
+  --pdam-500:#009FE3;
+  --pdam-400:#1AB8F2;
+  --pdam-300:#00C6FF;
+  --pdam-200:#BEEBFF;
+  --pdam-100:#E6F7FF;
+
+  --ink-900:#0F172A;
+  --ink-700:#1F2937;
+  --ink-600:#475569;
+  --ink-400:#94A3B8;
+
+  --ok-500:#16A34A;   /* selesai */
+  --warn-500:#EAB308; /* ditunda */
+  --proc-500:#2563EB; /* dikerjakan */
+  --rej-500:#EF4444;  /* ditolak */
+  --verify-500:#0EA5E9; /* diverifikasi */
+  --assign-500:#8B5CF6; /* ditugaskan */
+  --new-500:#38BDF8;  /* diajukan */
+}
+
+/* ====== Base Typography & links ========================== */
+body { color: var(--ink-900); }
+a { color: var(--pdam-600); }
+a:hover { color: var(--pdam-800); }
+
+/* ====== Navbar & Sidebar (AdminLTE) ====================== */
+.main-header.navbar {
+  background: linear-gradient(90deg, var(--pdam-800), var(--pdam-500));
+}
+.main-header .navbar-nav .nav-link, .brand-link {
+  color: #fff !important;
+}
+.brand-link { background: var(--pdam-800) !important; border-bottom: 0; }
+.brand-link .brand-text { font-weight: 700; }
+
+.main-sidebar { background-color: var(--pdam-900) !important; }
+.sidebar .nav-link { color: #D8EEFA; }
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover { background: rgba(255,255,255,.08); color: #fff; }
+
+/* ====== Cards ============================================ */
+.card { border: 1px solid #E5F0F8; border-radius: .75rem; }
+.card-header { background: #fff; border-bottom: 1px solid #E5F0F8; }
+h6.card-title-compact { color: var(--ink-600); }
+
+/* ====== Buttons (override primary & outline) ============= */
+.btn-primary {
+  background-color: var(--pdam-600);
+  border-color: var(--pdam-600);
+}
+.btn-primary:hover { background-color: var(--pdam-800); border-color: var(--pdam-800); }
+
+.btn-outline-primary {
+  color: var(--pdam-600);
+  border-color: var(--pdam-600);
+}
+.btn-outline-primary:hover {
+  color:#fff; background-color: var(--pdam-600); border-color: var(--pdam-600);
+}
+
+/* ====== Forms: focus ring ================================ */
+.form-control:focus, .custom-select:focus {
+  border-color: var(--pdam-500);
+  box-shadow: 0 0 0 .2rem rgba(0,159,227,.15);
+}
+
+/* ====== Badges warna status (dipakai di seluruh app) ===== */
+.badge-status { padding:.45rem .6rem; font-weight:600; border-radius:999px; }
+
+.badge-diajukan     { background: var(--new-500);    color:#fff; }
+.badge-ditugaskan   { background: var(--assign-500); color:#fff; }
+.badge-diverifikasi { background: var(--verify-500); color:#fff; }
+.badge-dikerjakan   { background: var(--proc-500);   color:#fff; }
+.badge-ditunda      { background: var(--warn-500);   color:#1f2937; }
+.badge-ditolak      { background: var(--rej-500);    color:#fff; }
+.badge-selesai      { background: var(--ok-500);     color:#fff; }
+
+/* ====== Map preview frame ================================ */
+.map-preview {
+  background: var(--pdam-100) !important;
+  border: 1px solid var(--pdam-200) !important;
+}
+
+/* ====== Notification pills (dropdown/daftar) ============= */
+.notify-unread { background: var(--pdam-500); color:#fff; }
+.notify-read   { background: #ECEFF4; color: var(--ink-700); }
+
+/* ====== Small utilities ================================= */
+.text-ink-600 { color: var(--ink-600) !important; }
+.bg-pdam-100  { background: var(--pdam-100) !important; }
+.border-pdam  { border-color: var(--pdam-200) !important; }
+.round-2xl    { border-radius: 1rem !important; }
